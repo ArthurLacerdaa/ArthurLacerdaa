@@ -23,7 +23,7 @@ Fora do expediente, gosto de problema de verdade: um sistema para uma comissão 
   <a href="https://desempenho-atletas.vercel.app"><img src="assets/projetos/desempenho-atletas.svg" width="49%" alt="Desempenho Atletas"></a>
   <a href="https://analisamega.vercel.app"><img src="assets/projetos/analisamega.svg" width="49%" alt="AnalisaMega"></a>
   <a href="https://github.com/ArthurLacerdaa/delta-builds-bot"><img src="assets/projetos/delta-builds-bot.svg" width="49%" alt="Delta Builds Bot"></a>
-  <a href="https://github.com/ArthurLacerdaa/estudio-jr-app"><img src="assets/projetos/estudio-jr.svg" width="49%" alt="Estúdio JR Financeiro"></a>
+  <a href="https://github.com/ArthurLacerdaa/estudio-jr-app"><img src="assets/projetos/estudio-jr.svg" width="49%" alt="Estúdio JR"></a>
   <a href="https://github.com/ArthurLacerdaa/biblioteca-api"><img src="assets/projetos/biblioteca-api.svg" width="49%" alt="Biblioteca API"></a>
 </p>
 
