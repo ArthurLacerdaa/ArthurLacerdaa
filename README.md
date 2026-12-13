@@ -8,9 +8,9 @@
 
 ### Sobre mim
 
-Sou estudante de **Engenharia de Software** na Universidade de Vassouras e estagiário de desenvolvimento na **DeepSoft**, onde ajudo a construir software científico para óleo e gás com C#, .NET e WPF em plugins para o Petrel. O time recebeu o **Prêmio ANP de Inovação Tecnológica de 2026**.
+Sou estudante de **Engenharia de Software** na Universidade de Vassouras e estagiário de desenvolvimento na **DeepSoft**, onde participo da construção de software científico para óleo e gás com C#, .NET e WPF em plugins para o Petrel. O time recebeu o **Prêmio ANP de Inovação Tecnológica de 2026**.
 
-Fora do expediente, gosto de problema de verdade: um sistema para uma comissão técnica comparar atletas, um app que controla o caixa de uma oficina e uma TV que a minha avó de 82 anos usa sozinha todo dia.
+Gosto de resolver problemas reais, dos desafios da indústria às necessidades do cotidiano, e essa curiosidade não termina no expediente. É assim que surgem meus projetos pessoais: um sistema para uma comissão técnica comparar atletas, um app que controla o caixa de uma oficina e uma TV que a minha avó de 82 anos usa sozinha todo dia. Acredito que a boa engenharia começa por entender o problema e termina quando a solução faz diferença na vida de alguém.
 
 - 🔧 Nos meus projetos o forte é o **backend**: Python, Django, FastAPI, APIs REST e banco bem modelado
 - 📱 Quando precisa ir para o celular: PWA com Capacitor, Flutter ou Android nativo
